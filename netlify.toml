@@ -1,0 +1,13 @@
+# Netlify: pehle React app build karo, phir dist/ folder live karo
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# /rooms/deluxe-room jaise pages refresh par bhi chalein
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
