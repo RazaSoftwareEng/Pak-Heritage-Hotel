@@ -183,6 +183,23 @@ section[id] { scroll-margin-top: 72px; }
 .nav-phone { display: flex; align-items: center; gap: 6px; font-size: 0.85rem; font-weight: 600; }
 .nav-toggle { display: none; }
 
+/* ============ Social icons ============ */
+.social { display: flex; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.social a {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid rgba(245, 249, 252, 0.3);
+  color: var(--ivory);
+  transition: background 0.3s, border-color 0.3s, color 0.3s, transform 0.3s var(--ease);
+}
+.social a:hover, .footer .social a:hover { background: var(--accent-light); border-color: var(--accent-light); color: var(--navy); transform: translateY(-2px); }
+.nav-social a { width: 34px; height: 34px; }
+.footer-social { margin-top: 22px; }
+.footer-social a { width: 40px; height: 40px; }
+
 @media (max-width: 1240px) {
   .nav-phone { display: none; }
 }

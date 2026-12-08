@@ -4,6 +4,7 @@ import { hotel, navLinks, rooms } from '../data/hotel';
 import { waLink } from '../lib/utils';
 import WhatsAppIcon from './WhatsAppIcon';
 import Logo from './Logo';
+import SocialLinks from './SocialLinks';
 
 const YEAR = new Date().getFullYear();
 
@@ -20,6 +21,7 @@ export default function Footer() {
             <p className="footer-about">
               Heritage hospitality on Davis Road, Lahore — home of {hotel.restaurant}.
             </p>
+            <SocialLinks className="footer-social" />
           </div>
           <div>
             <h4>Explore</h4>

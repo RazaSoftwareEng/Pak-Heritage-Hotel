@@ -34,6 +34,7 @@ export const hotelSchema = {
     postalCode: '54000',
     addressCountry: 'PK',
   },
+  sameAs: Object.values(hotel.social).filter(Boolean),
   hasMap: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(hotel.mapQuery)}`,
   checkinTime: '12:00',
   checkoutTime: '12:00',

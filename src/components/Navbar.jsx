@@ -3,6 +3,7 @@ import { Link, NavLink } from 'react-router-dom';
 import { Menu, X, Phone } from 'lucide-react';
 import { hotel, navLinks } from '../data/hotel';
 import Logo from './Logo';
+import SocialLinks from './SocialLinks';
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -39,6 +40,7 @@ export default function Navbar() {
         </nav>
 
         <div className="nav-actions">
+          <SocialLinks className="nav-social" size={16} />
           <a href={hotel.phoneHref} className="nav-phone">
             <Phone size={16} /> {hotel.phone}
           </a>

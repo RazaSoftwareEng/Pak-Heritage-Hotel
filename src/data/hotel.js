@@ -20,7 +20,7 @@ export const hotel = {
   googleUrl: 'https://www.google.com/search?q=Hotel+Pak+Heritage+Lahore',
   reception: 'Open 24 hours, 7 days a week',
   social: {
-    facebook: '', // khaali ho to icon nahi dikhega
+    facebook: 'https://www.facebook.com/shahjahanrestaurantlhr/', // khaali ho to icon nahi dikhega
     instagram: '',
   },
 };
