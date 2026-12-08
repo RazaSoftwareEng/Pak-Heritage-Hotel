@@ -74,7 +74,7 @@ export default function BookingBar({ className = '', defaultRoom }) {
           {[1, 2, 3, 4, 5, 6].map((n) => <option key={n} value={n}>{n} {n === 1 ? 'Guest' : 'Guests'}</option>)}
         </select>
       </label>
-      <button type="submit" className="btn btn-maroon">Check Availability</button>
+      <button type="submit" className="btn btn-primary">Check Availability</button>
     </form>
   );
 }

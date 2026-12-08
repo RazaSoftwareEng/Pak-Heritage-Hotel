@@ -1,7 +1,9 @@
 import { Link } from 'react-router-dom';
+import { Phone } from 'lucide-react';
 import { hotel, navLinks, rooms } from '../data/hotel';
 import { waLink } from '../lib/utils';
 import WhatsAppIcon from './WhatsAppIcon';
+import Logo from './Logo';
 
 const YEAR = new Date().getFullYear();
 
@@ -11,8 +13,8 @@ export default function Footer() {
       <footer className="footer">
         <div className="container footer-grid">
           <div>
-            <Link to="/" className="logo">
-              <span className="logo-mark">PH</span>
+            <Link to="/" className="logo" aria-label="Hotel Pak Heritage — Home">
+              <Logo size={64} alt="" />
               <span className="logo-text">Pak Heritage<small>Hotel · Lahore</small></span>
             </Link>
             <p className="footer-about">
@@ -31,6 +33,7 @@ export default function Footer() {
             <h4>Visit</h4>
             <p>{hotel.address}</p>
             <p><a href={hotel.phoneHref}>{hotel.phone}</a></p>
+            <p><a href={hotel.mobileHref}>{hotel.mobile}</a> (Call / WhatsApp)</p>
             <p><a href={`mailto:${hotel.email}`}>{hotel.email}</a></p>
           </div>
         </div>
@@ -40,8 +43,13 @@ export default function Footer() {
         </div>
       </footer>
 
-      <a href={waLink()} target="_blank" rel="noopener" className="wa-float" aria-label="Chat on WhatsApp">
-        <WhatsAppIcon size={28} />
+      <a href={hotel.mobileHref} className="float-btn float-call" aria-label={`Call now: ${hotel.mobile}`}>
+        <Phone size={22} />
+        <span>Call Now</span>
+      </a>
+      <a href={waLink()} target="_blank" rel="noopener" className="float-btn float-wa" aria-label={`Chat on WhatsApp: ${hotel.mobile}`}>
+        <WhatsAppIcon size={24} />
+        <span>WhatsApp</span>
       </a>
     </>
   );

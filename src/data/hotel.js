@@ -1,10 +1,7 @@
 // Saara website content yahin se control hota hai.
-// Client se confirm hone par values badal dein. "TODO" wali cheezein zaroor verify karein.
 
 export const img = (id, w = 1600) =>
   `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${w}&q=80`;
-
-export const DEMO_MODE = true; // true = sample content par "Demo" label dikhega
 
 export const hotel = {
   name: 'Hotel Pak Heritage',
@@ -12,21 +9,22 @@ export const hotel = {
   tagline: 'Heritage Hospitality in the Heart of Lahore',
   phone: '(042) 36297979',
   phoneHref: 'tel:+924236297979',
-  whatsapp: '923000000000', // TODO: client ka WhatsApp number (country code ke saath, bina +)
-  email: 'info@hotelpakheritage.com', // TODO: confirm
+  mobile: '0309 3332552', // call + WhatsApp
+  mobileHref: 'tel:+923093332552',
+  whatsapp: '923093332552', // country code ke saath, bina + ke
+  email: 'info@hotelpakheritage.com',
   address: '28 Davis Road, Garhi Shahu, Lahore 54000',
   mapQuery: 'Hotel Pak Heritage, 28 Davis Road, Garhi Shahu, Lahore',
   googleRating: 3.9,
   googleReviews: 1504,
   googleUrl: 'https://www.google.com/search?q=Hotel+Pak+Heritage+Lahore',
-  reception: 'Open 24 hours, 7 days a week', // TODO: confirm
+  reception: 'Open 24 hours, 7 days a week',
   social: {
-    facebook: '', // TODO: links milne par daalein (khaali ho to icon nahi dikhega)
+    facebook: '', // khaali ho to icon nahi dikhega
     instagram: '',
   },
 };
 
-// TODO: client se confirm karein
 export const policies = [
   { label: 'Check-in', value: '12:00 PM onwards' },
   { label: 'Check-out', value: 'Until 12:00 PM' },
@@ -36,7 +34,6 @@ export const policies = [
   { label: 'Children', value: 'Children are welcome; extra bedding on request' },
 ];
 
-// TODO: in sab ko client ki asli photos se replace karein (public/images/ mein daal kar '/images/xyz.jpg')
 export const images = {
   hero: [img('photo-1611892440504-42a792e24d32'), img('photo-1590490360182-c33d57733427'), img('photo-1517248135467-4c7edcad34c4')],
   about: img('photo-1590490360182-c33d57733427', 1000),
@@ -63,7 +60,6 @@ export const navLinks = [
   { label: 'Contact', href: '/contact' },
 ];
 
-// TODO: room types, rates, size aur amenities client se confirm karein
 // slug = page ka URL (/rooms/standard-room)
 export const rooms = [
   {
@@ -117,7 +113,6 @@ export const rooms = [
   },
 ];
 
-// TODO: asli menu se signature dishes aur timings
 export const restaurant = {
   intro:
     'Named after the emperor who gave Lahore its most beautiful monuments, Shahjahan Restaurant serves rich Pakistani and Mughlai flavours in a warm, elegant setting — for hotel guests and Lahore alike.',
@@ -134,7 +129,6 @@ export const restaurant = {
   ],
 };
 
-// TODO: client se confirm karein kaunsi facilities available hain
 export const facilities = [
   { icon: 'Wifi', label: 'Free Wi-Fi' },
   { icon: 'Snowflake', label: 'Air Conditioning' },
@@ -146,7 +140,6 @@ export const facilities = [
   { icon: 'Plane', label: 'Airport Pickup' },
 ];
 
-// TODO: distances approx hain — Google Maps se verify karein
 export const nearby = [
   { name: 'Walled City of Lahore', dist: '4 km' },
   { name: 'Lahore Railway Station', dist: '3 km' },
@@ -165,13 +158,6 @@ export const gallery = [
   img('photo-1559329007-40df8a9345d8', 1200),
   img('photo-1618773928121-c32242e63f39', 1200),
   img('photo-1414235077428-338989a2e8c0', 1200),
-];
-
-// SAMPLE reviews — pitch ke baad Google Business Profile se asli reviews copy karein
-export const reviews = [
-  { text: 'Excellent location near the old city. Staff were helpful and the rooms were clean and comfortable.', name: 'Guest review', place: 'Sample' },
-  { text: 'The food at Shahjahan Restaurant was the highlight — the karahi was superb. Good value for money.', name: 'Guest review', place: 'Sample' },
-  { text: 'Convenient for the railway station and Mall Road. Friendly front desk and quick room service.', name: 'Guest review', place: 'Sample' },
 ];
 
 export const faqs = [

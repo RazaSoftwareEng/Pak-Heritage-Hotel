@@ -16,7 +16,7 @@ export default function CtaBanner({
         <h2>{title}</h2>
         <p>{text}</p>
         <div className="btn-row center">
-          <a href={waLink()} target="_blank" rel="noopener" className="btn btn-gold">
+          <a href={waLink()} target="_blank" rel="noopener" className="btn btn-accent">
             <WhatsAppIcon size={18} /> WhatsApp Us
           </a>
           <a href={hotel.phoneHref} className="btn btn-ghost">

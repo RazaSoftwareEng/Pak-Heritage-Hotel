@@ -14,7 +14,7 @@ export default function LatestPosts() {
           ))}
         </div>
         <div className="center-cta">
-          <Link to="/blog" className="btn btn-maroon">View All Articles</Link>
+          <Link to="/blog" className="btn btn-primary">View All Articles</Link>
         </div>
       </div>
     </section>

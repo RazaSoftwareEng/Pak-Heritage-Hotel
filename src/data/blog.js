@@ -1,8 +1,7 @@
-import { img } from './hotel';
+import { img } from './hotel.js';
 
 // Blog posts. Naya post add karne ke liye isi array mein ek object daal dein.
 // body blocks: { h2: '...' } heading · { p: '...' } paragraph · { ul: ['...', '...'] } list
-// TODO: cover photos placeholder hain — Lahore ki apni/licensed photos lagayein
 
 export const posts = [
   {

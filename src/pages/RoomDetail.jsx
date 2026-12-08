@@ -3,7 +3,7 @@ import { useParams, Link } from 'react-router-dom';
 import { Users, BedDouble, Maximize, Check, Phone } from 'lucide-react';
 import { hotel, rooms } from '../data/hotel';
 import { waLink, formatPKR } from '../lib/utils';
-import useTitle from '../lib/useTitle';
+import useSeo from '../lib/useSeo';
 import PageHeader from '../components/PageHeader';
 import Reveal from '../components/Reveal';
 import BookingBar from '../components/BookingBar';
@@ -22,7 +22,7 @@ export default function RoomDetail() {
 function RoomView({ room }) {
   const [active, setActive] = useState(0);
   const others = rooms.filter((r) => r.slug !== room.slug);
-  useTitle(room.name, room.desc);
+  useSeo();
 
   return (
     <>
@@ -74,7 +74,7 @@ function RoomView({ room }) {
               </div>
               <BookingBar className="booking-stack" defaultRoom={room.name} />
               <div className="sidebar-or"><span>or</span></div>
-              <a href={waLink(`Assalam o Alaikum, I'd like to ask about the ${room.name}.`)} target="_blank" rel="noopener" className="btn btn-gold btn-block">
+              <a href={waLink(`Assalam o Alaikum, I'd like to ask about the ${room.name}.`)} target="_blank" rel="noopener" className="btn btn-accent btn-block">
                 <WhatsAppIcon size={18} /> Ask on WhatsApp
               </a>
               <a href={hotel.phoneHref} className="btn btn-outline btn-block">

@@ -1,4 +1,4 @@
-import useTitle from '../lib/useTitle';
+import useSeo from '../lib/useSeo';
 import Hero from '../components/Hero';
 import About from '../components/About';
 import Rooms from '../components/Rooms';
@@ -9,7 +9,7 @@ import LatestPosts from '../components/LatestPosts';
 import CtaBanner from '../components/CtaBanner';
 
 export default function Home() {
-  useTitle();
+  useSeo();
   return (
     <>
       <Hero />

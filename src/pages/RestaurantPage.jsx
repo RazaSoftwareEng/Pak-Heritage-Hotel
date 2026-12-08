@@ -1,12 +1,11 @@
 import { hotel, images } from '../data/hotel';
 import { waLink } from '../lib/utils';
-import useTitle from '../lib/useTitle';
+import useSeo from '../lib/useSeo';
 import PageHeader from '../components/PageHeader';
 import Restaurant from '../components/Restaurant';
 import Reveal from '../components/Reveal';
 import SectionHeading from '../components/SectionHeading';
 
-// TODO: client se confirm karein
 const highlights = [
   { title: 'Authentic Lahori Flavours', text: 'Karahi, biryani, BBQ and Mughlai classics prepared the traditional way.' },
   { title: 'Breakfast for Guests', text: 'Start your day with a hearty desi or continental breakfast.' },
@@ -14,7 +13,7 @@ const highlights = [
 ];
 
 export default function RestaurantPage() {
-  useTitle(hotel.restaurant, `${hotel.restaurant} at Hotel Pak Heritage, Lahore — authentic Pakistani and Mughlai cuisine on Davis Road.`);
+  useSeo();
   return (
     <>
       <PageHeader title={hotel.restaurant} eyebrow="Dine With Us" image={images.banners.restaurant} crumbs={[{ label: 'Restaurant' }]}>
@@ -45,7 +44,7 @@ export default function RestaurantPage() {
             <h2>Hungry already?</h2>
             <p>Ask us for today’s full menu and prices on WhatsApp, or reserve your table for tonight.</p>
           </div>
-          <a href={waLink(`Assalam o Alaikum, please share the ${hotel.restaurant} menu.`)} target="_blank" rel="noopener" className="btn btn-maroon">
+          <a href={waLink(`Assalam o Alaikum, please share the ${hotel.restaurant} menu.`)} target="_blank" rel="noopener" className="btn btn-primary">
             Request the Menu
           </a>
         </Reveal>

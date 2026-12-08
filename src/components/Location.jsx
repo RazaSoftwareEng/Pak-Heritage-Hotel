@@ -34,7 +34,7 @@ export default function Location() {
               ))}
             </ul>
             <a
-              className="btn btn-maroon"
+              className="btn btn-primary"
               href={`https://www.google.com/maps/dir/?api=1&destination=${q}`}
               target="_blank"
               rel="noopener"

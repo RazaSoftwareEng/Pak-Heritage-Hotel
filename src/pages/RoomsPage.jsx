@@ -1,5 +1,5 @@
 import { images } from '../data/hotel';
-import useTitle from '../lib/useTitle';
+import useSeo from '../lib/useSeo';
 import PageHeader from '../components/PageHeader';
 import SectionHeading from '../components/SectionHeading';
 import Rooms from '../components/Rooms';
@@ -7,7 +7,7 @@ import Policies from '../components/Policies';
 import CtaBanner from '../components/CtaBanner';
 
 export default function RoomsPage() {
-  useTitle('Rooms & Rates', 'Standard, Deluxe and Family rooms at Hotel Pak Heritage, Lahore. Book direct on WhatsApp for the best rates.');
+  useSeo();
   return (
     <>
       <PageHeader title="Rooms & Suites" eyebrow="Stay With Us" image={images.banners.rooms} crumbs={[{ label: 'Rooms' }]} />

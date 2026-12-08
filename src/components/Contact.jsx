@@ -35,6 +35,7 @@ export default function Contact() {
           <Reveal className="contact-card">
             <h3>Contact Us</h3>
             <a href={hotel.phoneHref} className="contact-row"><Phone size={18} /> {hotel.phone}</a>
+            <a href={hotel.mobileHref} className="contact-row"><Phone size={18} /> {hotel.mobile} (Call / WhatsApp)</a>
             <a href={waLink()} target="_blank" rel="noopener" className="contact-row"><WhatsAppIcon size={18} /> Chat on WhatsApp</a>
             <a href={`mailto:${hotel.email}`} className="contact-row"><Mail size={18} /> {hotel.email}</a>
             <p className="contact-row"><MapPin size={18} /> {hotel.address}</p>
@@ -43,7 +44,7 @@ export default function Contact() {
               <input placeholder="Your name" value={form.name} onChange={set('name')} required />
               <input placeholder="Phone number" type="tel" value={form.phone} onChange={set('phone')} required />
               <textarea placeholder="How can we help?" rows={4} value={form.message} onChange={set('message')} required />
-              <button className="btn btn-maroon" type="submit"><WhatsAppIcon size={18} /> Send via WhatsApp</button>
+              <button className="btn btn-primary" type="submit"><WhatsAppIcon size={18} /> Send via WhatsApp</button>
             </form>
           </Reveal>
 

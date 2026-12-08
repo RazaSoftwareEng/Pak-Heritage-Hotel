@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
 import { Menu, X, Phone } from 'lucide-react';
 import { hotel, navLinks } from '../data/hotel';
+import Logo from './Logo';
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -21,8 +22,8 @@ export default function Navbar() {
   return (
     <header className={`nav ${scrolled ? 'is-scrolled' : ''} ${open ? 'is-open' : ''}`}>
       <div className="container nav-inner">
-        <Link to="/" className="logo" onClick={() => setOpen(false)}>
-          <span className="logo-mark">PH</span>
+        <Link to="/" className="logo" aria-label="Hotel Pak Heritage — Home" onClick={() => setOpen(false)}>
+          <Logo alt="" />
           <span className="logo-text">
             Pak Heritage
             <small>Hotel · Lahore</small>
@@ -41,7 +42,7 @@ export default function Navbar() {
           <a href={hotel.phoneHref} className="nav-phone">
             <Phone size={16} /> {hotel.phone}
           </a>
-          <Link to="/contact" className="btn btn-gold btn-sm" onClick={() => setOpen(false)}>
+          <Link to="/contact" className="btn btn-accent btn-sm" onClick={() => setOpen(false)}>
             Book Now
           </Link>
           <button className="nav-toggle" onClick={() => setOpen(!open)} aria-label="Toggle menu">

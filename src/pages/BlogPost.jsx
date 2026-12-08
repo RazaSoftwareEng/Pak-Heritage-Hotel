@@ -3,7 +3,7 @@ import { Clock, CalendarDays, ArrowLeft } from 'lucide-react';
 import { posts, formatDate } from '../data/blog';
 import { hotel, rooms } from '../data/hotel';
 import { waLink } from '../lib/utils';
-import useTitle from '../lib/useTitle';
+import useSeo from '../lib/useSeo';
 import PageHeader from '../components/PageHeader';
 import BlogCard from '../components/BlogCard';
 import WhatsAppIcon from '../components/WhatsAppIcon';
@@ -23,7 +23,7 @@ export default function BlogPost() {
 }
 
 function PostView({ post }) {
-  useTitle(post.title, post.excerpt);
+  useSeo();
   const related = posts.filter((p) => p.slug !== post.slug).slice(0, 3);
 
   return (
@@ -48,7 +48,7 @@ function PostView({ post }) {
               <span className="eyebrow">Stay With Us</span>
               <h3>Visiting Lahore?</h3>
               <p>Stay at {hotel.name} on Davis Road — minutes from the city’s best sights.</p>
-              <a href={waLink()} target="_blank" rel="noopener" className="btn btn-gold btn-block"><WhatsAppIcon size={18} /> Book on WhatsApp</a>
+              <a href={waLink()} target="_blank" rel="noopener" className="btn btn-accent btn-block"><WhatsAppIcon size={18} /> Book on WhatsApp</a>
             </div>
             <div className="sidebar-card">
               <h3>Our Rooms</h3>

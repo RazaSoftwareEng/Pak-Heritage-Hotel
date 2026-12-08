@@ -1,14 +1,14 @@
 import { useState } from 'react';
 import { images } from '../data/hotel';
 import { posts } from '../data/blog';
-import useTitle from '../lib/useTitle';
+import useSeo from '../lib/useSeo';
 import PageHeader from '../components/PageHeader';
 import BlogCard from '../components/BlogCard';
 
 const categories = ['All', ...new Set(posts.map((p) => p.category))];
 
 export default function BlogPage() {
-  useTitle('Blog', 'Lahore travel guides, food tips and heritage stories from Hotel Pak Heritage.');
+  useSeo();
   const [cat, setCat] = useState('All');
   const list = cat === 'All' ? posts : posts.filter((p) => p.category === cat);
   const [featured, ...rest] = list;

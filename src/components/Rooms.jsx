@@ -44,7 +44,7 @@ export default function Rooms({ heading = true }) {
                       <small>Best rates on request</small>
                     )}
                   </div>
-                  <Link to={`/rooms/${room.slug}`} className="btn btn-maroon btn-sm">
+                  <Link to={`/rooms/${room.slug}`} className="btn btn-primary btn-sm">
                     View Room
                   </Link>
                 </div>

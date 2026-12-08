@@ -31,7 +31,7 @@ export default function Restaurant({ showLink = false }) {
               href={waLink(`Assalam o Alaikum, I'd like to reserve a table at ${hotel.restaurant}.`)}
               target="_blank"
               rel="noopener"
-              className="btn btn-gold"
+              className="btn btn-accent"
             >
               Reserve a Table
             </a>

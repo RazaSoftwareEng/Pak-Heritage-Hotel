@@ -3,6 +3,7 @@ import { Star, MapPin } from 'lucide-react';
 import { hotel, images } from '../data/hotel';
 import { Link } from 'react-router-dom';
 import BookingBar from './BookingBar';
+import Logo from './Logo';
 
 export default function Hero() {
   const [active, setActive] = useState(0);
@@ -22,6 +23,7 @@ export default function Hero() {
       <div className="hero-overlay" />
 
       <div className="container hero-content">
+        <Logo size={84} className="hero-logo" />
         <p className="hero-eyebrow">
           <span className="hero-rating">
             <Star size={14} fill="currentColor" /> {hotel.googleRating} · {hotel.googleReviews.toLocaleString()} Google reviews
@@ -38,7 +40,7 @@ export default function Hero() {
           <MapPin size={16} /> {hotel.address}
         </p>
         <div className="hero-cta">
-          <Link to="/rooms" className="btn btn-gold">Explore Rooms</Link>
+          <Link to="/rooms" className="btn btn-accent">Explore Rooms</Link>
           <Link to="/restaurant" className="btn btn-ghost">Shahjahan Restaurant</Link>
         </div>
       </div>
